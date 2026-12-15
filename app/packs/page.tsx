@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Packs(){return <main><div className="eyebrow">The RITEDITS collection</div><h1>Editing packs</h1><div className="grid"><section className="card"><div className="eyebrow">Digital product</div><h2>RITEDITS OFFICIAL SFX PACK</h2><p className="muted">A collection of sound effects for your video edits. Designed to work with all editing software.</p><p className="price">$6.99 USD</p><Link className="btn" href="/cart">Add to cart</Link></section></div></main>}

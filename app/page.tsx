@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Home(){return <main className="hero"><div className="eyebrow">Tools for creators</div><h1>MAKE EVERY EDIT<br/>HIT DIFFERENT.</h1><p className="muted">Sound effects and editing resources made for creators who care about every detail.</p><Link className="btn" href="/packs">Explore the packs</Link><Link className="btn secondary" href="/contact">Work with us</Link></main>}

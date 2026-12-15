@@ -1,0 +1,2 @@
+import Link from "next/link";
+export default function Cart(){return <main><div className="eyebrow">Your selection</div><h1>Your cart</h1><section className="card"><h2>RITEDITS OFFICIAL SFX PACK</h2><p className="muted">Digital download · $6.99 USD</p><p className="price">$6.99</p><p className="muted">Checkout setup is not active yet. Configure PayPal credentials and complete the setup instructions before accepting payments.</p><Link className="btn" href="/account">Sign in to continue</Link></section></main>}
